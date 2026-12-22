@@ -1,5 +1,5 @@
 Sphinx>=9.2,<10
-sphinx_book_theme
+sphinx-book-theme==1.4.0
 
 # Keep the transitive Soup Sieve dependency on a patched release.
 soupsieve>=4.0.0,<5
